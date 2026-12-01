@@ -48,7 +48,8 @@ Layout: max width 1200px, side gutter at least 16px, everything must work at 400
 - Free workbook buttons: `https://letters.bydeesign.com/`
 - "See what's inside": `/decode/`.
 - "Ready now? DeBrand yourself today" on the home page: `https://start.bydeesign.com/debrand/`.
-- "DeBrand yourself today" button on the DeBrand page, and every "Join DeBrand" button: the Stripe payment link `https://buy.stripe.com/14A14g7nReaHbdbdjLfIs00`.
+- "See Decode Your Brand" button in the Decode card on the DeBrand page: `https://start.bydeesign.com/decode/`.
+- Every "Join DeBrand" button (and only those): the Stripe payment link `https://buy.stripe.com/14A14g7nReaHbdbdjLfIs00`.
 - "Sign in" links: `https://deia.bydeesign.com`.
 - "See how DeBrand works": `/debrand/`
 - Deia and Mira links: `https://deia.bydeesign.com` and `https://mira.bydeesign.com`
