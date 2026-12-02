@@ -40,7 +40,7 @@ a { color: inherit; }
 .hl { color: var(--lime); }
 .hl.o { color: var(--orange); }
 .hl.p { color: var(--peri); }
-.strike { color: var(--orange); text-decoration: line-through; text-decoration-thickness: .06em; }
+.strike { white-space: nowrap; color: var(--orange); text-decoration: line-through; text-decoration-thickness: .06em; }
 .btn {
   display: inline-flex; align-items: center; min-height: 48px; font-family: var(--caps); font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; line-height: 1;
   background: var(--lime); color: var(--ink); border: 2px solid var(--lime); border-radius: 0; padding: 15px 28px;
@@ -172,9 +172,10 @@ footer span { font-size: 13px; }
 
 /* hero: sized to sit above the fold with the header */
 .dx-hero { padding-block: clamp(28px, 3.6vw, 52px) clamp(40px, 5vw, 72px); }
-.dx-hero .eyebrow { max-width: 62rem; margin-bottom: clamp(16px, 2vw, 24px); }
-.dx-hero h1 { font-family: var(--caps); font-weight: 800; text-transform: uppercase; letter-spacing: -0.015em; line-height: .96; font-size: clamp(32px, 4.8vw, 68px); max-width: 20ch; }
-.dx-hero-row { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: clamp(28px, 5vw, 72px); align-items: start; margin-top: clamp(22px, 2.6vw, 36px); border-top: 1px solid var(--cream); padding-top: clamp(20px, 2.4vw, 32px); }
+.dx-hero .eyebrow { max-width: none; margin-bottom: clamp(16px, 2vw, 24px); }
+.dx-hero h1 { font-family: var(--caps); font-weight: 800; text-transform: uppercase; letter-spacing: -0.015em; line-height: .96; font-size: clamp(34px, 5.8vw, 84px); }
+.dx-hero-row { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, .65fr); gap: clamp(28px, 5vw, 72px); align-items: center; margin-top: clamp(8px, 1vw, 14px); }
+.dx-hero .lede { margin-top: clamp(20px, 2.4vw, 32px); }
 .dx-hero .lede { font-size: clamp(15px, 1.2vw, 17px); line-height: 1.7; color: var(--body-text); max-width: 600px; }
 .dx-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: clamp(18px, 2vw, 26px); }
 .dx-price-line { font-size: 14px; line-height: 1.55; font-weight: 600; color: var(--cream); max-width: 34rem; margin-top: 18px; }
