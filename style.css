@@ -175,7 +175,7 @@ footer span { font-size: 13px; }
 .dx-hero .eyebrow { max-width: none; margin-bottom: clamp(16px, 2vw, 24px); }
 .dx-hero h1 { font-family: var(--caps); font-weight: 800; text-transform: uppercase; letter-spacing: -0.015em; line-height: .96; font-size: clamp(34px, 5.8vw, 84px); }
 .dx-hero-row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .7fr); gap: clamp(20px, 4vw, 56px); align-items: end; margin-top: clamp(8px, 1vw, 14px); }
-.dx-hero-row > div { align-self: start; padding-bottom: clamp(32px, 4.4vw, 64px); }
+.dx-hero-row > div { align-self: center; padding-block: clamp(24px, 3vw, 44px); }
 .dx-hero-row { --pad: 16px; --bleed: calc((100vw - min(100vw, 1200px)) / 2 + var(--pad)); }
 @media (min-width: 640px) { .dx-hero-row { --pad: clamp(20px, 5vw, 56px); } }
 /* Photo runs off the right edge of the page so the cropped elbow is out of sight */
