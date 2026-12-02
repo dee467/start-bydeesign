@@ -171,10 +171,14 @@ footer span { font-size: 13px; }
 .dx-q.solid { background: var(--ink); border-color: var(--ink); }
 
 /* hero: sized to sit above the fold with the header */
-.dx-hero { padding-block: clamp(28px, 3.6vw, 52px) clamp(40px, 5vw, 72px); }
+.dx-hero { padding-block: clamp(28px, 3.6vw, 52px) 0; border-bottom: 1px solid var(--rule); overflow: hidden; }
 .dx-hero .eyebrow { max-width: none; margin-bottom: clamp(16px, 2vw, 24px); }
 .dx-hero h1 { font-family: var(--caps); font-weight: 800; text-transform: uppercase; letter-spacing: -0.015em; line-height: .96; font-size: clamp(34px, 5.8vw, 84px); }
-.dx-hero-row { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, .65fr); gap: clamp(28px, 5vw, 72px); align-items: center; margin-top: clamp(8px, 1vw, 14px); }
+.dx-hero-row { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .7fr); gap: clamp(20px, 4vw, 56px); align-items: end; margin-top: clamp(8px, 1vw, 14px); }
+.dx-hero-row > div { align-self: start; padding-bottom: clamp(32px, 4.4vw, 64px); }
+.dx-hero-img { display: block; width: 100%; height: auto; max-height: 640px; object-fit: contain; object-position: bottom center; align-self: end; }
+.dx-hero-quote { border-bottom: 1px solid var(--rule); }
+.dx-hero-quote .dx-q { max-width: 860px; margin-inline: auto; text-align: left; }
 .dx-hero .lede { margin-top: clamp(20px, 2.4vw, 32px); }
 .dx-hero .lede { font-size: clamp(15px, 1.2vw, 17px); line-height: 1.7; color: var(--body-text); max-width: 600px; }
 .dx-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: clamp(18px, 2vw, 26px); }
@@ -300,6 +304,7 @@ footer span { font-size: 13px; }
   .offer, .about-grid, .cols, .dx-two, .dx-two.wide-l, .dx-two.wide-r, .dx-hero-row, .dx-stage, .dx-again, .dx-status, .dx-fit, .dx-dirs { grid-template-columns: minmax(0, 1fr); }
   .dx-rows > li { grid-template-columns: minmax(48px, auto) minmax(0, 1fr); }
   .dx-rows > li p, .dx-rows > li > div { grid-column: 1 / -1; }
+  .dx-hero-img { max-height: 440px; object-position: bottom right; }
 }
 @media (max-width: 520px) {
   .logo { font-size: 18px; }
