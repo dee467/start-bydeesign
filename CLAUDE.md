@@ -21,21 +21,21 @@ CLAUDE.md
 First job: extract the CSS from `index.html` into `style.css`, move the embedded photo into `images/dee.webp`, and link both. The page must look identical afterwards.
 
 ## Design system (do not change without being asked)
-Colours: ink `#0C0C0C`, cream `#F8F3EF` (page background), paper `#FFFFFF`, rule `#E2DBD1`, muted text `#55524A`, lime `#E3E8A9`, periwinkle `#B5C5EE`, orange `#D95E28`. Colour is used sparingly: small dots, one highlight word, the dark closing band.
+Dark, bold, edgy. Updated December 2026 by Dee's instruction: the whole site moved from the earlier cream/serif look to this system. The Decode page (`decode/`) still has its own light CSS and has not been restyled.
 
-Fonts (Google Fonts): Instrument Serif for lowercase headlines, League Spartan 700/800 for caps (hero headline, card titles, FAQ questions, buttons, wordmark), Montserrat for body text.
+Colours: ink `#0C0C0C` (page background), ink-2 `#131313` and card `#171717` (alternate bands and panels), rule `#2C2C2C`, cream `#F8F3EF` (headlines, and the full-bleed light block), muted `#B9B2A7`, body text `#D8D3CB`, lime `#E3E8A9`, periwinkle `#B5C5EE`, orange `#D95E28`. Colour comes in as highlight words, hard-edged panels and full-bleed blocks (orange, cream, lime, periwinkle). Dark text on those blocks.
+
+Fonts (Google Fonts): League Spartan 700/800, uppercase, for every headline, card title, FAQ question, button and the wordmark. Montserrat for body text and italic quotes. No serif. (Lovelo and Times New Roman MT Condensed from the Brand Quick Guide are not web fonts, so League Spartan stands in.)
 
 Type scale:
-- Hero h1: League Spartan 800, uppercase, `clamp(44px, 6.6vw, 96px)`, line-height .95
-- Section h2: Instrument Serif, lowercase, `clamp(48px, 6.4vw, 92px)`, line-height .92, letter-spacing -0.025em
-- Closing h2: `clamp(50px, 7vw, 104px)`
-- Card and FAQ titles: League Spartan 800 uppercase, `clamp(22px, 2.9vw, 38px)`
+- DeBrand hero h1: `clamp(32px, 4.8vw, 68px)`, line-height .96, full width above a two-column row. Header plus hero must fit above the fold at 1280x720 and 1440x900. Do not enlarge it.
+- Section h2 (`.d`, `.dx-h`): League Spartan 800 uppercase, line-height .95, about `clamp(34px, 5.4vw, 80px)`
 - Body paragraphs: Montserrat, about 15 to 17px, line-height 1.7 to 1.75. Keep body text small.
-- Never lowercase the word "I" or a proper name. Use the `.keep` class for headings like "I'm Dee."
+- Never lowercase the word "I" or a proper name. Headlines are uppercase through CSS, so write them in normal sentence case in the HTML.
 
-Header: wordmark left, a few nav links, ghost pill button right, thin rule underneath. Footer: dark strip with wordmark left and "© 2026 ByDeesign" right. Both are identical on every page.
+Header: wordmark left, a few nav links, ghost rectangular button right, thin rule underneath. Footer: strip with wordmark left and "© 2026 ByDeesign" right. Both are identical on every page.
 
-Layout: max width 1200px, side gutter at least 16px, everything must work at 400px wide with no horizontal scroll. Cards are white with a 1px rule border and 20px radius. Buttons are pill-shaped. Keep visible focus states and respect `prefers-reduced-motion`.
+Layout: everything must work at 400px wide with no horizontal scroll. Buttons are rectangular, 2px border, hard offset shadow (orange, or lime on orange blocks). Quotes sit in boxed panels. No rounded corners. Keep visible focus states and respect `prefers-reduced-motion`. Preview checks: 1440px, 1280x720 for the fold, 400px.
 
 ## Copy rules
 - Use only copy Dee supplies. Do not invent copy, prices, guarantees, testimonials or names.
