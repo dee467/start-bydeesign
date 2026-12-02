@@ -120,6 +120,9 @@ a { color: inherit; }
 /* FAQ */
 .faq { padding-block: clamp(72px, 9vw, 128px); background: var(--ink-2); border-top: 1px solid var(--rule); }
 .faq h2 { font-size: clamp(34px, 5.4vw, 80px); margin-bottom: clamp(28px, 4vw, 48px); }
+.faq details { padding-block: 16px; }
+.faq summary { font-size: clamp(15px, 1.4vw, 19px); line-height: 1.2; letter-spacing: 0; }
+.faq details p { margin-top: 12px; }
 details { border-top: 1px solid var(--rule); padding-block: 24px; }
 details:last-of-type { border-bottom: 1px solid var(--rule); }
 summary { cursor: pointer; font-family: var(--caps); font-weight: 800; text-transform: uppercase; letter-spacing: -0.01em; line-height: 1.05; font-size: clamp(20px, 2.2vw, 30px); list-style: none; display: flex; justify-content: space-between; gap: 20px; align-items: baseline; }
@@ -159,6 +162,8 @@ footer span { font-size: 13px; }
 .dx-h.xxl { font-size: clamp(64px, 14vw, 210px); line-height: .85; letter-spacing: -0.03em; }
 .dx-h.nocase { text-transform: none; }
 .dx-head { margin-bottom: clamp(32px, 5vw, 56px); max-width: 1000px; }
+.c { text-align: center; margin-inline: auto; }
+.dx-head.c { max-width: 1000px; }
 .dx-rule { border-top: 2px solid var(--cream); padding-top: clamp(28px, 4vw, 40px); }
 .cream .dx-rule { border-color: var(--ink); }
 .dx-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 5vw, 64px); align-items: start; }
@@ -180,8 +185,10 @@ footer span { font-size: 13px; }
 @media (min-width: 640px) { .dx-hero-row { --pad: clamp(20px, 5vw, 56px); } }
 /* Photo runs off the right edge of the page so the cropped elbow is out of sight */
 .dx-hero-img { display: block; width: calc(100% + var(--bleed)); max-width: none; margin-right: calc(-1 * var(--bleed)); height: auto; max-height: min(640px, calc(100vh - 160px)); object-fit: contain; object-position: bottom right; align-self: end; }
-.dx-hero-quote { border-bottom: 1px solid var(--rule); }
-.dx-hero-quote .dx-q { max-width: 860px; margin-inline: auto; text-align: left; }
+.dx-hero-quote { background: var(--peri); border-bottom: 0; padding-block: clamp(36px, 5vw, 68px); }
+.dx-hero-quote .dx-q { border: 0; padding: 0; max-width: 940px; margin-inline: auto; text-align: center; }
+.dx-hero-quote blockquote { color: var(--ink); font-weight: 600; font-size: clamp(20px, 2.4vw, 32px); line-height: 1.4; }
+.dx-hero-quote figcaption { color: var(--ink); margin-top: 20px; }
 .dx-hero .lede { margin-top: clamp(20px, 2.4vw, 32px); }
 .dx-hero .lede { font-size: clamp(15px, 1.2vw, 17px); line-height: 1.7; color: var(--body-text); max-width: 600px; }
 .dx-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin-top: clamp(18px, 2vw, 26px); }
@@ -288,8 +295,14 @@ footer span { font-size: 13px; }
 .dx-waitlist .ls { font-size: 15px; line-height: 1.9; }
 .dx-waitlist .ls a { color: var(--peri); text-underline-offset: 4px; }
 
+/* Why I built Deia */
+.dx-two.photo-l { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; }
+.dx-two.photo-l .pr p:first-child { font-size: clamp(17px, 1.6vw, 21px); }
+.dx-deia-row { align-items: center; margin-top: clamp(32px, 4vw, 56px); }
+.dx-deia-row .dx-q { margin: 0; }
+
 /* FAQ extras */
-.dx-faq { max-width: 960px; }
+.dx-faq { max-width: 960px; margin-inline: auto; }
 .dx-faq details:first-of-type { border-top: 2px solid var(--cream); }
 .dx-faq details:last-of-type { border-bottom: 2px solid var(--cream); }
 .dx-faq details .dx-q { margin-top: 20px; max-width: 640px; }
@@ -304,7 +317,7 @@ footer span { font-size: 13px; }
 /* RESPONSIVE */
 @media (max-width: 1120px) { .top nav a.link { display: none; } }
 @media (max-width: 900px) {
-  .offer, .about-grid, .cols, .dx-two, .dx-two.wide-l, .dx-two.wide-r, .dx-hero-row, .dx-stage, .dx-again, .dx-status, .dx-fit, .dx-dirs { grid-template-columns: minmax(0, 1fr); }
+  .offer, .about-grid, .cols, .dx-two, .dx-two.wide-l, .dx-two.wide-r, .dx-two.photo-l, .dx-hero-row, .dx-stage, .dx-again, .dx-status, .dx-fit, .dx-dirs { grid-template-columns: minmax(0, 1fr); }
   .dx-rows > li { grid-template-columns: minmax(48px, auto) minmax(0, 1fr); }
   .dx-rows > li p, .dx-rows > li > div { grid-column: 1 / -1; }
   .dx-hero-img { max-height: 440px; object-position: bottom right; }
