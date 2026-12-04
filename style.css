@@ -326,6 +326,34 @@ footer span { font-size: 13px; }
   .waitlist .dx-hero-img { max-height: 560px; }
 }
 
+/* DeBrand waitlist opt-in */
+.optin .dx-hero h1 { font-size: clamp(42px, min(6.6vw, 11vh), 96px); }
+.waitlist.optin .dx-hero .lede { font-size: clamp(16px, 1.25vw, 18px); max-width: 34rem; }
+.optin-cred { display: inline-block; margin-left: 10px; padding-left: 12px; border-left: 2px solid var(--orange); color: var(--cream); }
+@media (max-width: 640px) { .optin-cred { display: block; margin: 6px 0 0; padding: 0; border: 0; } }
+/* Flodesk form, restyled to match the site. !important beats the CSS Flodesk injects at runtime */
+.optin .optin-fd { margin-top: clamp(20px, 2.4vw, 28px); max-width: 600px; min-height: 52px; }
+.optin .optin-fd [class*="__container"], .optin .optin-fd [class*="__wrapper"], .optin .optin-fd form, .optin .optin-fd [class*="__content"] { background: transparent !important; box-shadow: none !important; border: 0 !important; margin: 0 !important; padding: 0 !important; max-width: none !important; width: 100% !important; text-align: left !important; }
+.optin .optin-fd [class*="__container"] { overflow: visible !important; }
+.optin .optin-fd [class*="__title"], .optin .optin-fd [class*="__subtitle"] { display: none !important; }
+.optin .optin-fd [class*="__content"] { display: flex !important; flex-wrap: wrap; gap: 14px; align-items: flex-start; }
+.optin .optin-fd [class*="__fields"] { flex: 1 1 240px; min-width: 0; margin: 0 !important; }
+.optin .optin-fd [class*="__field"]:not([class*="__fields"]) { margin-bottom: 0 !important; }
+.optin .optin-fd [class*="__field"]:not([class*="__fields"]) + [class*="__field"] { margin-top: 12px !important; }
+.optin .optin-fd [class*="__control"] { height: 52px !important; border: 2px solid var(--cream) !important; border-radius: 0 !important; background: var(--ink) !important; color: var(--cream) !important; font: 500 16px/24px var(--body) !important; padding: 12px 16px !important; }
+.optin .optin-fd [class*="__label"] { color: var(--muted) !important; font: 500 16px/24px var(--body) !important; padding: 12px 16px !important; border: 2px solid transparent !important; }
+.optin .optin-fd [class*="__footer"] { margin: 0 !important; padding: 0 !important; }
+.optin .optin-fd [class*="__button"] { width: auto !important; height: 52px !important; border: 2px solid var(--lime) !important; border-radius: 0 !important; background: var(--lime) !important; color: var(--ink) !important; font: 700 13px/1 var(--caps) !important; letter-spacing: .14em !important; text-transform: uppercase !important; padding: 0 28px !important; box-shadow: 5px 5px 0 var(--orange) !important; cursor: pointer; }
+.optin .optin-fd [class*="__success-message"], .optin .optin-fd [class*="__success-message"] * { color: var(--cream) !important; font: 600 18px/1.5 var(--body) !important; text-align: left !important; }
+@media (max-width: 520px) { .optin .optin-fd [class*="__fields"], .optin .optin-fd [class*="__footer"] { flex: 1 1 100%; } .optin .optin-fd [class*="__button"] { width: 100% !important; } }
+.optin-micro { margin-top: 18px; font-size: 13px; line-height: 1.6; color: var(--muted); max-width: 36rem; }
+.optin-micro a { color: var(--peri); text-underline-offset: 4px; }
+@media (max-width: 900px) {
+  .optin .dx-hero h1 { font-size: clamp(40px, 11.5vw, 92px); }
+  .optin .dx-hero-row > div { padding-bottom: 0; }
+  .optin .dx-hero-img { max-height: 440px; }
+}
+
 /* RESPONSIVE */
 @media (max-width: 1120px) { .top nav a.link { display: none; } }
 @media (max-width: 900px) {
