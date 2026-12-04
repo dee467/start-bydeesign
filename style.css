@@ -346,6 +346,16 @@ footer span { font-size: 13px; }
 .optin .optin-fd [class*="__button"] { width: auto !important; height: 52px !important; border: 2px solid var(--lime) !important; border-radius: 0 !important; background: var(--lime) !important; color: var(--ink) !important; font: 700 13px/1 var(--caps) !important; letter-spacing: .14em !important; text-transform: uppercase !important; padding: 0 28px !important; box-shadow: 5px 5px 0 var(--orange) !important; cursor: pointer; }
 .optin .optin-fd [class*="__success-message"], .optin .optin-fd [class*="__success-message"] * { color: var(--cream) !important; font: 600 18px/1.5 var(--body) !important; text-align: left !important; }
 @media (max-width: 520px) { .optin .optin-fd [class*="__fields"], .optin .optin-fd [class*="__footer"] { flex: 1 1 100%; } .optin .optin-fd [class*="__button"] { width: 100% !important; } }
+/* Layout fixes checked against the live Flodesk markup */
+.optin .optin-fd #fd-form-6b12d1b0da48fc9368e3a599 > div { background: transparent !important; }
+.optin .optin-fd [class*="__content"] { justify-content: flex-start !important; flex-wrap: wrap !important; }
+.optin .optin-fd [class*="__fields"] { flex: 1 1 240px !important; width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important; display: block !important; }
+.optin .optin-fd [class*="__field"]:not([class*="__fields"]) { width: 100% !important; max-width: none !important; margin-left: 0 !important; margin-right: 0 !important; margin-top: 0 !important; padding: 0 !important; }
+.optin .optin-fd [class*="__control"] { width: 100% !important; margin: 0 !important; }
+.optin .optin-fd [class*="__footer"] { flex: 0 0 auto !important; width: auto !important; }
+.optin .optin-fd [class*="__button"] { margin: 0 !important; }
+@media (max-width: 520px) { .optin .optin-fd [class*="__fields"], .optin .optin-fd [class*="__footer"] { flex: 1 1 100% !important; } .optin .optin-fd [class*="__footer"], .optin .optin-fd [class*="__button"] { width: 100% !important; } }
+@media (max-width: 400px) { .optin-cred { font-size: 12px; letter-spacing: .08em; } }
 .optin-micro { margin-top: 18px; font-size: 13px; line-height: 1.6; color: var(--muted); max-width: 36rem; }
 .optin-micro a { color: var(--peri); text-underline-offset: 4px; }
 @media (max-width: 900px) {
