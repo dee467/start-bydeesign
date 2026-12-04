@@ -314,13 +314,17 @@ footer span { font-size: 13px; }
 .dx-close .dx-block-line { font-size: clamp(26px, 3.6vw, 52px); }
 .dx-close .small { font-size: 15px; font-weight: 600; margin-top: 28px; }
 
-/* DeBrand waitlist confirmation: the sales hero on its own, filling the screen */
-.waitlist { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
-.waitlist main { flex: 1; display: flex; flex-direction: column; }
-.waitlist .dx-hero { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
-.waitlist .dx-hero > .wrap { width: 100%; }
+/* DeBrand waitlist confirmation: the sales hero on its own, starting close under the header */
 .waitlist .top .wrap { min-height: 73px; }
-.waitlist .dx-hero .lede { margin-top: 8px; font-size: clamp(17px, 1.6vw, 21px); max-width: 30rem; }
+.waitlist .dx-hero { padding-top: 16px; }
+.waitlist .dx-hero-row { margin-top: 0; }
+.waitlist .dx-hero h1 { font-size: clamp(52px, min(9.7vw, 15.5vh), 140px); line-height: .92; }
+.waitlist .dx-hero .lede { margin-top: 16px; font-size: clamp(17px, 1.6vw, 21px); max-width: 30rem; }
+.waitlist .dx-hero-img { max-height: min(860px, calc(100vh - 170px)); max-height: min(860px, calc(100svh - 170px)); }
+@media (max-width: 900px) {
+  .waitlist .dx-hero h1 { font-size: clamp(48px, 14vw, 112px); }
+  .waitlist .dx-hero-img { max-height: 560px; }
+}
 
 /* RESPONSIVE */
 @media (max-width: 1120px) { .top nav a.link { display: none; } }
