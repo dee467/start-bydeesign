@@ -314,6 +314,14 @@ footer span { font-size: 13px; }
 .dx-close .dx-block-line { font-size: clamp(26px, 3.6vw, 52px); }
 .dx-close .small { font-size: 15px; font-weight: 600; margin-top: 28px; }
 
+/* DeBrand waitlist confirmation: the sales hero on its own, filling the screen */
+.waitlist { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
+.waitlist main { flex: 1; display: flex; flex-direction: column; }
+.waitlist .dx-hero { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
+.waitlist .dx-hero > .wrap { width: 100%; }
+.waitlist .top .wrap { min-height: 73px; }
+.waitlist .dx-hero .lede { margin-top: 8px; font-size: clamp(17px, 1.6vw, 21px); max-width: 30rem; }
+
 /* RESPONSIVE */
 @media (max-width: 1120px) { .top nav a.link { display: none; } }
 @media (max-width: 900px) {
