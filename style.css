@@ -86,6 +86,7 @@ a { color: inherit; }
 .offer ul { list-style: none; padding: 0; display: grid; gap: 0; }
 .offer li { padding-block: 12px; border-top: 1px solid var(--rule); }
 .offer li:last-child { border-bottom: 1px solid var(--rule); }
+.offer .right > ul:first-child li:first-child { border-top: 0; padding-top: 0; }
 .fine { font-weight: 700; color: var(--cream); }
 .links { display: flex; gap: 14px 24px; flex-wrap: wrap; align-items: center; margin-top: 6px; }
 .links a.plain, a.plain { font-weight: 700; text-underline-offset: 4px; color: var(--peri); }
