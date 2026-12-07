@@ -378,6 +378,10 @@ footer span { font-size: 13px; }
   .founding-week .dx-hero .lede { margin-top: 20px; }
 }
 
+/* Founding round: home page DeBrand card */
+.offer .fr-tag { display: inline-block; margin-top: 18px; background: var(--orange); color: var(--ink); font-weight: 700; font-size: 13px; line-height: 1.5; padding: 8px 12px; }
+.offer .fr-note { font-size: 13px; line-height: 1.6; color: var(--muted); margin-top: 10px; max-width: 22rem; }
+
 /* RESPONSIVE */
 @media (max-width: 1120px) { .top nav a.link { display: none; } }
 @media (max-width: 900px) {
