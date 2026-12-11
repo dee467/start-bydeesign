@@ -365,11 +365,6 @@ footer span { font-size: 13px; }
   .optin .dx-hero-img { max-height: 440px; }
 }
 
-/* Founding round: top bar and price box line */
-.dx-bar { background: var(--orange); color: var(--ink); font-weight: 700; font-size: 13px; line-height: 1.5; text-align: center; padding: 8px 16px; }
-.dx-table .hero-row .pc { display: block; }
-.dx-table .hero-row .pc .p { display: block; }
-.dx-table .hero-row .founding { display: block; width: 0; min-width: 100%; margin-top: 14px; font-size: 15px; font-weight: 600; line-height: 1.6; color: var(--cream); }
 .founding-week .dx-hero-img { max-height: min(640px, calc(100vh - 196px)); }
 @media (max-width: 900px) { .founding-week .dx-hero-img { max-height: 440px; } }
 @media (min-width: 901px) {
@@ -379,9 +374,6 @@ footer span { font-size: 13px; }
   .founding-week .dx-hero .lede { margin-top: 20px; }
 }
 
-/* Founding round: home page DeBrand card */
-.offer .fr-tag { display: inline-block; margin-top: 18px; background: var(--orange); color: var(--ink); font-weight: 700; font-size: 13px; line-height: 1.5; padding: 8px 12px; }
-.offer .fr-note { font-size: 13px; line-height: 1.6; color: var(--muted); margin-top: 10px; max-width: 22rem; }
 
 /* RESPONSIVE */
 @media (max-width: 1120px) { .top nav a.link { display: none; } }
