@@ -50,6 +50,7 @@ Layout: everything must work at 400px wide with no horizontal scroll. Buttons ar
 - "Ready now? DeBrand yourself today" on the home page: `https://start.bydeesign.com/debrand/`.
 - "See Decode Your Brand" button in the Decode card on the DeBrand page: `https://start.bydeesign.com/decode/`.
 - Every "Join DeBrand" button (and only those): `https://start.bydeesign.com/debrand/early-access/` (from 11 Dec 2026, after the founding round closed; the Stripe payment link was `https://buy.stripe.com/14A14g7nReaHbdbdjLfIs00`).
+- Exception, `/debrand/join/` (added 17 Dec 2026): a hidden, always-open page for Decode members. It is not linked from any page, has `noindex`, and its buttons go to the Stripe payment link above, not the early-access page. Do not link it from public pages or add it to a sitemap.
 - "Sign in" links: `https://deia.bydeesign.com`.
 - "See how DeBrand works": `/debrand/`
 - Deia and Mira links: `https://deia.bydeesign.com` and `https://mira.bydeesign.com`
