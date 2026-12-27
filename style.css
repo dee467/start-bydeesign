@@ -406,3 +406,13 @@ footer span { font-size: 13px; }
 .dc-quote { max-width: 820px; margin: clamp(32px, 5vw, 56px) auto 0; }
 .dc .final .dc-close { font-family: var(--caps); font-weight: 800; text-transform: uppercase; line-height: 1.05; font-size: clamp(26px, 3.6vw, 52px); max-width: 900px; margin-top: 0; }
 @media (max-width: 900px) { .dc-steps { grid-template-columns: minmax(0, 1fr); } .dc .top nav a.link { display: none; } }
+
+/* Decode: single-column blocks are centred */
+.dc .wrap.narrow, .dc .dx-quote, .dc .dc-quote, .dc .dx-faq { text-align: center; }
+.dc .narrow .dx-head { margin-inline: auto; }
+.dc .dx-faq summary { position: relative; justify-content: center; padding-inline: 36px; }
+.dc .dx-faq summary::after { position: absolute; right: 0; top: 50%; transform: translateY(-50%); }
+.dc .dx-faq details p { margin-inline: auto; }
+/* Decode: line endings (no single word left on its own line) */
+.dc h1, .dc h2, .dc h3, .dc summary, .dc .dx-pull, .dc .dc-close { text-wrap: balance; }
+.dc p, .dc li, .dc blockquote, .dc figcaption { text-wrap: pretty; orphans: 2; widows: 2; }
