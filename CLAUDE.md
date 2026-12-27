@@ -21,7 +21,7 @@ CLAUDE.md
 First job: extract the CSS from `index.html` into `style.css`, move the embedded photo into `images/dee.webp`, and link both. The page must look identical afterwards.
 
 ## Design system (do not change without being asked)
-Dark, bold, edgy. Updated December 2026 by Dee's instruction: the whole site moved from the earlier cream/serif look to this system. The Decode page (`decode/`) still has its own light CSS and has not been restyled.
+Dark, bold, edgy. Updated December 2026 by Dee's instruction: the whole site moved from the earlier cream/serif look to this system. The Decode page (`decode/`) uses this system with extras scoped to `body.dc` in `style.css` (serif italic accents, paper grain, torn edges, hand-drawn marks, scroll interactions), approved by Dee on 27 December 2026. `decode/mira/` still uses the old light `decode/decode.css`.
 
 Colours: ink `#0C0C0C` (page background), ink-2 `#131313` and card `#171717` (alternate bands and panels), rule `#2C2C2C`, cream `#F8F3EF` (headlines, and the full-bleed light block), muted `#B9B2A7`, body text `#D8D3CB`, lime `#E3E8A9`, periwinkle `#B5C5EE`, orange `#D95E28`. Colour comes in as highlight words, hard-edged panels and full-bleed blocks (orange, cream, lime, periwinkle). Dark text on those blocks.
 
