@@ -404,7 +404,7 @@ footer span { font-size: 13px; }
 .dc-step h3 { font-family: var(--caps); font-weight: 800; text-transform: uppercase; line-height: 1; font-size: clamp(24px, 2.8vw, 38px); color: var(--c); }
 .dc-step p { margin-top: 18px; font-size: clamp(15px, 1.2vw, 17px); line-height: 1.75; color: var(--body-text); }
 .dc-quote { max-width: 820px; margin: clamp(32px, 5vw, 56px) auto 0; }
-.dc .final .dc-close { font-family: var(--caps); font-weight: 800; text-transform: uppercase; line-height: 1.05; font-size: clamp(26px, 3.6vw, 52px); max-width: 900px; margin-top: 0; }
+.dc .final .dc-close { font-family: var(--caps); font-weight: 800; text-transform: uppercase; line-height: 1.05; font-size: clamp(21px, 6vw, 26px); max-width: 900px; margin-top: 0; }
 @media (max-width: 900px) { .dc-steps { grid-template-columns: minmax(0, 1fr); } .dc .top nav a.link { display: none; } }
 
 /* Decode: single-column blocks are centred */
@@ -416,3 +416,4 @@ footer span { font-size: 13px; }
 /* Decode: line endings (no single word left on its own line) */
 .dc h1, .dc h2, .dc h3, .dc summary, .dc .dx-pull, .dc .dc-close { text-wrap: balance; }
 .dc p, .dc li, .dc blockquote, .dc figcaption { text-wrap: pretty; orphans: 2; widows: 2; }
+@media (min-width: 640px) { .dc .final .dc-close { font-size: clamp(26px, 3.6vw, 52px); } }
