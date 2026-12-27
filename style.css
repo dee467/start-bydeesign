@@ -475,3 +475,8 @@ footer span { font-size: 13px; }
 .dc mark { background: linear-gradient(transparent 62%, #D95E2880 62%, #D95E2880 92%, transparent 92%) 0 0 / 100% 100% no-repeat; }
 .js .dc mark { background-size: 0 100%; } .js .dc mark.in { background-size: 100% 100%; }
 @media (prefers-reduced-motion: reduce) { .js .dc mark { background-size: 100% 100%; } }
+/* revised copy: longer headline, January line */
+.dc .dc-words h1 { font-size: clamp(36px, 4.8vw, 70px); max-width: 15ch; }
+.dc .dc-words .dc-measure p { margin: 0; } .dc .dc-words .dc-measure p + p { margin-top: 16px; }
+.dc .dc-jan { font-weight: 600; margin-top: 28px; }
+.dc .final .dc-jan { max-width: 520px; margin-inline: auto; }
